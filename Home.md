@@ -1,3 +1,6 @@
+# About
+This application is all about storing and managing users username and password. It is easier to extract password corresponding to username provided by user as password is copied to clipboard. After we provide username we just need to paste where we need password.
+
 # Requirements
 Install pyperclip package to use this application properly.
 
@@ -11,6 +14,6 @@ You can install this application just by typing following code in your terminal
 `$ sudo pip3  instal lock-pass`
 
 # Finally 
-Run this application just by typing
+Now you are ready to use this application. Run this application just by typing:
 
 `$ lock-pass`
