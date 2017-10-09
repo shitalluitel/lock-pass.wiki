@@ -11,7 +11,7 @@ You may get an error message that says: “Pyperclip could not find a copy/paste
 # Installation
 You can install this application just by typing following code in your terminal
 
-`$ sudo pip3  instal lock-pass`
+`$ sudo pip3  install lock-pass`
 
 # Finally 
 Now you are ready to use this application. Run this application just by typing:
